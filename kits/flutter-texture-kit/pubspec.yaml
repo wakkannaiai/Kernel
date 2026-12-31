@@ -1,0 +1,31 @@
+name: flutter_texture_kit
+description: "Framework-agnostic pure-Flutter 12-category × 35-pattern toolkit combining 4 seamless 50%-gray Nano Banana organic tiles, 30 pure-float GLSL 460 procedural patterns (including game, painterly, and artisan craft textures), and 1 pure-vector SVG sparse doodle wallpaper with orthogonal L0 ambient washes."
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg_kit:
+    path: ../flutter-svg-kit
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/textures/washi_paper.png
+    - assets/textures/fine_linen.png
+    - assets/textures/mineral_plaster.png
+    - assets/textures/silk_damask.png
+  shaders:
+    - shaders/tactile_texture_relief.frag
+    - shaders/procedural_pattern_engine.frag
+    - shaders/game_pattern_engine.frag
+    - shaders/painterly_pattern_engine.frag
+    - shaders/craft_pattern_engine.frag

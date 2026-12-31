@@ -1,0 +1,69 @@
+name: flutter_shader_kit
+description: "Zero-dependency GLSL 460 UI Shader Component Kit (49 shaders across procedural textures, physical materials, optical glass, SDF geometry, game VFX, 2D SDF lighting, anime/painting idioms, artisan craft styles, universal frame SDFs, and zero-atlas JFA+TMP typography)."
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_shaders: ^0.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  shaders:
+    - shaders/mica_grain_canvas.frag
+    - shaders/specular_border.frag
+    - shaders/aurora_glass.frag
+    - shaders/voronoi_crystal.frag
+    - shaders/anisotropic_metal.frag
+    - shaders/halftone_dither.frag
+    - shaders/blueprint_grid.frag
+    - shaders/thin_film_iridescence.frag
+    - shaders/subsurface_glow.frag
+    - shaders/clearcoat_bevel.frag
+    - shaders/liquid_glass_lens.frag
+    - shaders/frosted_acrylic.frag
+    - shaders/metaball_fluid.frag
+    - shaders/conic_beam_border.frag
+    - shaders/squircle_shadow.frag
+    - shaders/dissolve_burn.frag
+    - shaders/shockwave_ripple.frag
+    - shaders/hologram_glitch.frag
+    - shaders/sdf_soft_shadow.frag
+    - shaders/sdf_ambient_occlusion.frag
+    - shaders/sdf_global_illumination.frag
+    - shaders/sdf_volumetric_rays.frag
+    - shaders/sdf_normal_rim.frag
+    - shaders/sdf_caustics_refract.frag
+    - shaders/recessed_well.frag
+    - shaders/game_resource_bar.frag
+    - shaders/radial_cooldown_sweep.frag
+    - shaders/crt_barrel_screen.frag
+    - shaders/impact_chromatic_vignette.frag
+    - shaders/gacha_rarity_beam.frag
+    - shaders/kuwahara_painterly.frag
+    - shaders/flat_graphic_surface.frag
+    - shaders/cel_shaded_surface.frag
+    - shaders/semi_impasto_surface.frag
+    - shaders/impasto_oil_surface.frag
+    - shaders/rule_transition.frag
+    - shaders/komorebi_bokeh.frag
+    - shaders/clay_soft_emboss.frag
+    - shaders/riso_misregister_card.frag
+    - shaders/sumie_ink_bleed.frag
+    - shaders/patina_brass_bevel.frag
+    - shaders/pixel_bevel_quantize.frag
+    - shaders/carved_stone_rune.frag
+    - shaders/wobbly_ink_contour.frag
+    - shaders/universal_frame_sdf.frag
+    - shaders/perimeter_sweep_border.frag
+    - shaders/text_jfa_init.frag
+    - shaders/text_jfa_step.frag
+    - shaders/text_tmp_surface.frag

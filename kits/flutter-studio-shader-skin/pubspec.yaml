@@ -1,0 +1,31 @@
+name: flutter_studio_shader_skin
+description: "Concrete GLSL shader + SVG ornament implementation of flutter_fluent_studio_kit's abstract StudioSkin contract."
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lucide_icons_flutter: ^4.0.5
+  flutter_fluent_studio_kit:
+    path: ../flutter-fluent-studio-kit
+  flutter_shader_kit:
+    path: ../flutter-shader-kit
+  flutter_svg_kit:
+    path: ../flutter-svg-kit
+  flutter_texture_kit:
+    path: ../flutter-texture-kit
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  fluent_ui: ^4.18.2
+
+flutter:
+  uses-material-design: false
+  shaders:
+    - shaders/nine_slice_recolor.frag

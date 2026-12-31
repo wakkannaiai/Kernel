@@ -1,0 +1,29 @@
+name: flutter_game_ui_kit
+description: "Game Demo & Anime Gacha (二游) UI Kit providing 9-slice parametric/raster frames, non-rectangular contours, GameStudioSkin (DIP adapter for flutter_fluent_studio_kit), 2.5D tilt cards, juice physics, combat HUD widgets, and gacha reveal showcase."
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lucide_icons_flutter: ^4.0.5
+  flutter_shader_kit:
+    path: ../flutter-shader-kit
+  flutter_svg_kit:
+    path: ../flutter-svg-kit
+  flutter_texture_kit:
+    path: ../flutter-texture-kit
+  flutter_fluent_studio_kit:
+    path: ../flutter-fluent-studio-kit
+
+dev_dependencies:
+  fluent_ui: ^4.18.2
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: false

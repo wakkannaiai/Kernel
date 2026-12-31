@@ -1,0 +1,21 @@
+name: flutter_svg_kit
+description: "Framework-agnostic pure-Flutter SVG kit bundling 52 unified-grid semantic vectors, RGB/HSL/Hex color helpers, and a live GLSL ShaderMask foil/iridescence shader."
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  shaders:
+    - shaders/svg_foil_mask.frag

@@ -1,0 +1,6 @@
+*
+!kits/
+kits/**/.dart_tool
+kits/**/build
+kits/**/.flutter-plugins*
+kits/**/pubspec.lock
